@@ -43,6 +43,6 @@ Group activity recognition from player and ball trajectories with graph neural n
 
 **Master's thesis: Career Mobility in Professional Football.** How do moves to stronger or weaker clubs at ages 18–23 affect a player's later market value? Causal effect estimation with learned representations of player histories (TU Wien × WU Vienna).
 
-## Research achievements
+## Research 
 
 **[CLEF 2025 CheckThat!, 2nd place, Task 4b](https://github.com/CemAshbaugh/CheckThat-Lab-at-CLEF-2025).** Co-author of AIRwaves, combining dual encoders and neural re-ranking for scientific source retrieval.
