@@ -4,7 +4,7 @@
 
 MSc Data Science student at TU Wien working on applied machine learning in football: tracking data, tactical analysis and player development. Based in Barcelona from February 2027 (exchange at UPC).
 
-[LinkedIn](https://www.linkedin.com/in/tim-gre%C3%9F) · [Email](mailto:timgress123@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/tim-gress/) · [Email](mailto:timgress123@gmail.com)
 
 ## Projects
 
@@ -43,6 +43,6 @@ How did each Premier League team play in 2015/16? 1.3M StatsBomb events in Neo4j
 
 **Master's thesis: Career Mobility in Professional Football.** How do moves to stronger or weaker clubs at ages 18–23 affect a player's later market value? Causal effect estimation with learned representations of player histories (TU Wien × WU Vienna).
 
-## Research 
+## Research
 
 **[CLEF 2025 CheckThat!, 2nd place, Task 4b](https://github.com/CemAshbaugh/CheckThat-Lab-at-CLEF-2025).** Co-author of AIRwaves, combining dual encoders and neural re-ranking for scientific source retrieval.
