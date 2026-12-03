@@ -4,9 +4,8 @@
 
 MSc Data Science student at TU Wien working on applied machine learning in football, with a focus on tracking data, tactical analysis and player development.
 
-Based in Barcelona from February 2027 (UPC exchange).
 
-## Selected Football Analytics Projects
+## Projects
 
 | Project | Focus |
 | --- | --- |
