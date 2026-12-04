@@ -1,10 +1,18 @@
 # Tim Greß
 
-**Football Analytics · Machine Learning · Data Science**
+**MSc Data Science @ TU Wien · Football Analytics · Machine Learning & Computer Vision**
 
-MSc Data Science student at TU Wien working on applied machine learning in football: tracking data, tactical analysis and player development. Based in Barcelona from February 2027 (exchange at UPC).
+I'm a Master's student in Data Science at TU Wien, particularly interested in how machine learning can help us better understand football.
 
-[LinkedIn](https://www.linkedin.com/in/tim-gre%C3%9F) · [Email](mailto:timgress123@gmail.com)
+My recent work includes extracting player positions from match footage, recognising football actions with graph neural networks, analysing tactical patterns across a Premier League season, and studying international player mobility using nearly half a million transfers.
+
+For my master's thesis, I'm investigating how moves to stronger or weaker clubs affect the career development of young professional football players, combining causal inference with machine learning.
+
+Beyond football, I co-authored [a paper at CLEF 2025](https://ceur-ws.org/Vol-4038/paper_63.pdf), where our team placed second in the international CheckThat! Task 4b.
+
+From February 2027, I'll be based in Barcelona for an exchange semester at UPC.
+
+[LinkedIn](https://www.linkedin.com/in/tim-gress/) · [Email](mailto:timgress123@gmail.com)
 
 ## Projects
 
@@ -38,11 +46,3 @@ How did each Premier League team play in 2015/16? 1.3M StatsBomb events in Neo4j
 </td>
 </tr>
 </table>
-
-## Current research
-
-**Master's thesis: Career Mobility in Professional Football.** How do moves to stronger or weaker clubs at ages 18–23 affect a player's later market value? Causal effect estimation with learned representations of player histories (TU Wien × WU Vienna).
-
-## Research 
-
-**[CLEF 2025 CheckThat!, 2nd place, Task 4b](https://github.com/CemAshbaugh/CheckThat-Lab-at-CLEF-2025).** Co-author of AIRwaves, combining dual encoders and neural re-ranking for scientific source retrieval.
